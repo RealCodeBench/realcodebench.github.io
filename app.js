@@ -457,8 +457,10 @@
     root.id = 'top';
     root.innerHTML = `${header()}<main id="main">${hero()}
       <section class="wrap block" id="rubrics">
-        ${heading(1,t('Has the user changed the request?','再谈同一件事，要求变了吗？'),loading)}
-        <div id="example-list"></div>
+        ${heading(1,t('From user requests to acceptance criteria','从用户要求到验收标准'),
+          t('Choose a task and switch between turns to see what the user asked for and how to check the agent’s work.',
+            '选一个案例，切换对话轮次，看看用户当时提出了什么要求，以及怎样判断智能体是否做到了。'))}
+        <div id="example-list">${loading}</div>
       </section>
       <section class="mint block" id="framework"><div class="wrap">
         ${heading(2,t('From a real conversation to a repeatable test','怎样把一次真实协作变成可重复的评测？'))}
@@ -512,16 +514,10 @@
     });
     const data = await read('assets/data/site-data.json');
     const d = data?.fig2c?.v6_layers?.D;
-    const intro = document.querySelector('#rubrics .chapter p');
     if (d) {
       const strip = document.querySelector('.numbers');
       strip.innerHTML = metrics(d);
       strip.hidden = false;
-      intro.textContent = t(
-        `Users revise a requirement in ${d.tasks_with_revisions} of the ${d.tasks} tasks.`,
-        `${d.tasks} 道题中，有 ${d.tasks_with_revisions} 道涉及需求修订。`);
-    } else {
-      intro.remove();
     }
     examples(d ? data : null);
     if (d) document.querySelector('#method').innerHTML = method(d);
