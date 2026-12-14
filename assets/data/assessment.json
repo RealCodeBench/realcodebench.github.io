@@ -1,0 +1,16 @@
+{
+  "tasks": 84,
+  "manual": "v6-manuals.2",
+  "planned_turns": 970,
+  "modes": {
+    "adaptive": 83,
+    "single_turn": 1
+  },
+  "versions": 1252,
+  "checks": 1816,
+  "evidence": {
+    "both": 797,
+    "workspace": 358,
+    "response": 97
+  }
+}

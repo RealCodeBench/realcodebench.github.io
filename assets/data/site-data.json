@@ -1,0 +1,1404 @@
+{
+  "meta": {
+    "project_name": "RealCodeBench",
+    "snapshot_date": "2026-12-13",
+    "tasks": 84,
+    "independent_verify": 74,
+    "d_atomic_requirements": 1252,
+    "d_criteria": 2942,
+    "d_scenarios": 4781,
+    "notes": {
+      "en": {
+        "layers": "D covers 84 final benchmark tasks and counts planned user turns. The actual number of turns can vary.",
+        "manual": "The v6.19 manual is for research analysis. See assessment.json for counts from the v6-manuals.2 scoring manuals.",
+        "counts": "d_* counts apply to benchmark tasks only. independent_verify counts tasks with a separate verification directory.",
+        "study": "For fig2b, pct excludes unknown cases."
+      },
+      "zh": {
+        "layers": "D 表示最终交付的 84 道评测任务。轮次按任务计划统计，实际对话轮次可以变化。",
+        "manual": "v6.19 用于研究分析。评测智能体使用的 v6-manuals.2 评分手册统计见 assessment.json。",
+        "counts": "d_ 开头的计数仅含评测任务。independent_verify 表示有单独验收目录的题数。",
+        "study": "fig2b 中的 pct 按已知样本计算。"
+      }
+    }
+  },
+  "showcases": [
+    {
+      "case_id": "001-H01",
+      "stats": {
+        "turns": 13,
+        "atoms": 17,
+        "chains": 17,
+        "revisions": 0,
+        "returns": 10,
+        "abab": 7,
+        "criteria": 25,
+        "scenarios": 35
+      }
+    },
+    {
+      "case_id": "080-MR25",
+      "stats": {
+        "turns": 18,
+        "atoms": 29,
+        "chains": 26,
+        "revisions": 3,
+        "returns": 5,
+        "abab": 3,
+        "criteria": 55,
+        "scenarios": 82
+      }
+    },
+    {
+      "case_id": "133-HE13",
+      "stats": {
+        "turns": 7,
+        "atoms": 9,
+        "chains": 4,
+        "revisions": 5,
+        "returns": 0,
+        "abab": 0,
+        "criteria": 22,
+        "scenarios": 34
+      }
+    },
+    {
+      "case_id": "136-HE16",
+      "stats": {
+        "turns": 10,
+        "atoms": 9,
+        "chains": 9,
+        "revisions": 0,
+        "returns": 1,
+        "abab": 0,
+        "criteria": 13,
+        "scenarios": 33
+      }
+    }
+  ],
+  "fig2a": {
+    "工程岗位": {
+      "name_zh": "工程岗位",
+      "name_en": "Engineering roles",
+      "total_labels": 41,
+      "items": [
+        {
+          "label_zh": "前端工程师",
+          "label_en": "Frontend engineer",
+          "count": 15,
+          "pct": 17.86
+        },
+        {
+          "label_zh": "后端工程师",
+          "label_en": "Backend engineer",
+          "count": 14,
+          "pct": 16.67
+        },
+        {
+          "label_zh": "全栈应用工程师",
+          "label_en": "Full-stack engineer",
+          "count": 13,
+          "pct": 15.48
+        },
+        {
+          "label_zh": "数据工程师",
+          "label_en": "Data engineer",
+          "count": 6,
+          "pct": 7.14
+        },
+        {
+          "label_zh": "游戏工程师",
+          "label_en": "Game engineer",
+          "count": 6,
+          "pct": 7.14
+        },
+        {
+          "label_zh": "移动端工程师",
+          "label_en": "Mobile engineer",
+          "count": 6,
+          "pct": 7.14
+        },
+        {
+          "label_zh": "开发运维工程师",
+          "label_en": "DevOps engineer",
+          "count": 5,
+          "pct": 5.95
+        },
+        {
+          "label_zh": "桌面客户端工程师",
+          "label_en": "Desktop app engineer",
+          "count": 5,
+          "pct": 5.95
+        },
+        {
+          "label_zh": "模型训练/推理工程师",
+          "label_en": "Model training and inference engineer",
+          "count": 5,
+          "pct": 5.95
+        },
+        {
+          "label_zh": "分析工程师",
+          "label_en": "Analytics engineer",
+          "count": 3,
+          "pct": 3.57
+        },
+        {
+          "label_zh": "构建工程师",
+          "label_en": "Build engineer",
+          "count": 3,
+          "pct": 3.57
+        },
+        {
+          "label_zh": "计算机视觉工程师",
+          "label_en": "Computer vision engineer",
+          "count": 3,
+          "pct": 3.57
+        },
+        {
+          "label_zh": "质量保障自动化/软件开发测试工程师",
+          "label_en": "Test automation engineer",
+          "count": 3,
+          "pct": 3.57
+        },
+        {
+          "label_zh": "软件代码分析工程师",
+          "label_en": "Code analysis engineer",
+          "count": 3,
+          "pct": 3.57
+        },
+        {
+          "label_zh": "人工智能应用/智能体工程师",
+          "label_en": "AI application and agent engineer",
+          "count": 2,
+          "pct": 2.38
+        },
+        {
+          "label_zh": "可观测性工程师",
+          "label_en": "Observability engineer",
+          "count": 2,
+          "pct": 2.38
+        },
+        {
+          "label_zh": "多媒体工程师",
+          "label_en": "Multimedia engineer",
+          "count": 2,
+          "pct": 2.38
+        },
+        {
+          "label_zh": "应用安全工程师",
+          "label_en": "Application security engineer",
+          "count": 2,
+          "pct": 2.38
+        },
+        {
+          "label_zh": "性能工程师",
+          "label_en": "Performance engineer",
+          "count": 2,
+          "pct": 2.38
+        },
+        {
+          "label_zh": "科学计算工程师",
+          "label_en": "Scientific computing engineer",
+          "count": 2,
+          "pct": 2.38
+        },
+        {
+          "label_zh": "仿真工程师",
+          "label_en": "Simulation engineer",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "发布工程师",
+          "label_en": "Release engineer",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "可视化系统工程师",
+          "label_en": "Visualization engineer",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "可靠性/韧性测试工程师",
+          "label_en": "Reliability and resilience test engineer",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "图像处理工程师",
+          "label_en": "Image processing engineer",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "图形/渲染工程师",
+          "label_en": "Graphics and rendering engineer",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "工业自动化工程师",
+          "label_en": "Industrial automation engineer",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "开发工具/集成开发环境工程师",
+          "label_en": "Developer tools and IDE engineer",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "技术写作工程师",
+          "label_en": "Technical writer",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "持续集成/交付工程师",
+          "label_en": "CI/CD engineer",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "支付与交易应用工程师",
+          "label_en": "Payments and transactions engineer",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "数值计算工程师",
+          "label_en": "Numerical computing engineer",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "数据库工程师",
+          "label_en": "Database engineer",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "机器学习系统工程师",
+          "label_en": "Machine learning systems engineer",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "框架/程序库工程师",
+          "label_en": "Framework and library engineer",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "测试基础设施工程师",
+          "label_en": "Test infrastructure engineer",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "测试工具工程师",
+          "label_en": "Test tooling engineer",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "生产工程师",
+          "label_en": "Production engineer",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "系统软件工程师",
+          "label_en": "Systems software engineer",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "行业信息研究/经营分析",
+          "label_en": "Industry research and business analysis",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "量化开发工程师",
+          "label_en": "Quantitative developer",
+          "count": 1,
+          "pct": 1.19
+        }
+      ]
+    },
+    "开发平台": {
+      "name_zh": "开发平台",
+      "name_en": "Development environment",
+      "total_labels": 1,
+      "items": [
+        {
+          "label_zh": "Linux",
+          "label_en": "Linux",
+          "count": 84,
+          "pct": 100.0
+        }
+      ]
+    },
+    "交付物细项": {
+      "name_zh": "交付物细项",
+      "name_en": "Deliverables",
+      "total_labels": 23,
+      "items": [
+        {
+          "label_zh": "源代码",
+          "label_en": "Source code",
+          "count": 73,
+          "pct": 86.9
+        },
+        {
+          "label_zh": "文本答复或操作指导",
+          "label_en": "Written answers or instructions",
+          "count": 48,
+          "pct": 57.14
+        },
+        {
+          "label_zh": "分析、审查或评测报告",
+          "label_en": "Analysis, review or evaluation reports",
+          "count": 31,
+          "pct": 36.9
+        },
+        {
+          "label_zh": "技术文档",
+          "label_en": "Technical documentation",
+          "count": 19,
+          "pct": 22.62
+        },
+        {
+          "label_zh": "数据处理或分析结果",
+          "label_en": "Processed data or analysis results",
+          "count": 16,
+          "pct": 19.05
+        },
+        {
+          "label_zh": "架构或技术设计",
+          "label_en": "Architecture or technical designs",
+          "count": 16,
+          "pct": 19.05
+        },
+        {
+          "label_zh": "脚本或自动化程序",
+          "label_en": "Scripts or automation",
+          "count": 16,
+          "pct": 19.05
+        },
+        {
+          "label_zh": "配置文件",
+          "label_en": "Configuration files",
+          "count": 15,
+          "pct": 17.86
+        },
+        {
+          "label_zh": "提交、补丁或合并请求",
+          "label_en": "Commits, patches or merge requests",
+          "count": 13,
+          "pct": 15.48
+        },
+        {
+          "label_zh": "测试代码",
+          "label_en": "Test code",
+          "count": 13,
+          "pct": 15.48
+        },
+        {
+          "label_zh": "部署或配置后的运行对象",
+          "label_en": "Deployed or configured systems",
+          "count": 10,
+          "pct": 11.9
+        },
+        {
+          "label_zh": "构建产物或二进制",
+          "label_en": "Build artifacts or binaries",
+          "count": 9,
+          "pct": 10.71
+        },
+        {
+          "label_zh": "图像",
+          "label_en": "Images",
+          "count": 8,
+          "pct": 9.52
+        },
+        {
+          "label_zh": "数据文件或数据集",
+          "label_en": "Data files or datasets",
+          "count": 8,
+          "pct": 9.52
+        },
+        {
+          "label_zh": "计划",
+          "label_en": "Plans",
+          "count": 7,
+          "pct": 8.33
+        },
+        {
+          "label_zh": "数据库结构或迁移",
+          "label_en": "Database schemas or migrations",
+          "count": 6,
+          "pct": 7.14
+        },
+        {
+          "label_zh": "软件包或归档",
+          "label_en": "Packages or archives",
+          "count": 4,
+          "pct": 4.76
+        },
+        {
+          "label_zh": "接口契约或 Schema",
+          "label_en": "API contracts or schemas",
+          "count": 3,
+          "pct": 3.57
+        },
+        {
+          "label_zh": "模型或检查点",
+          "label_en": "Models or checkpoints",
+          "count": 2,
+          "pct": 2.38
+        },
+        {
+          "label_zh": "环境、权限或凭据配置",
+          "label_en": "Environment, permission or credential settings",
+          "count": 2,
+          "pct": 2.38
+        },
+        {
+          "label_zh": "界面设计或原型",
+          "label_en": "Interface designs or prototypes",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "视频或动画",
+          "label_en": "Videos or animations",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "音频",
+          "label_en": "Audio",
+          "count": 1,
+          "pct": 1.19
+        }
+      ]
+    },
+    "应用领域大类": {
+      "name_zh": "应用领域大类",
+      "name_en": "Application domains",
+      "total_labels": 28,
+      "items": [
+        {
+          "label_zh": "科学研究",
+          "label_en": "Scientific research",
+          "count": 12,
+          "pct": 14.29
+        },
+        {
+          "label_zh": "企业管理与服务",
+          "label_en": "Business management and services",
+          "count": 7,
+          "pct": 8.33
+        },
+        {
+          "label_zh": "软件与信息技术服务",
+          "label_en": "Software and IT services",
+          "count": 7,
+          "pct": 8.33
+        },
+        {
+          "label_zh": "农业与食品",
+          "label_en": "Agriculture and food",
+          "count": 6,
+          "pct": 7.14
+        },
+        {
+          "label_zh": "工业制造",
+          "label_en": "Manufacturing",
+          "count": 6,
+          "pct": 7.14
+        },
+        {
+          "label_zh": "游戏与互动娱乐",
+          "label_en": "Games and interactive entertainment",
+          "count": 6,
+          "pct": 7.14
+        },
+        {
+          "label_zh": "物流与供应链",
+          "label_en": "Logistics and supply chains",
+          "count": 5,
+          "pct": 5.95
+        },
+        {
+          "label_zh": "系统与设备运行",
+          "label_en": "Systems and equipment operations",
+          "count": 5,
+          "pct": 5.95
+        },
+        {
+          "label_zh": "仪器仪表",
+          "label_en": "Instrumentation",
+          "count": 4,
+          "pct": 4.76
+        },
+        {
+          "label_zh": "环境与可持续发展",
+          "label_en": "Environment and sustainability",
+          "count": 4,
+          "pct": 4.76
+        },
+        {
+          "label_zh": "商贸与零售",
+          "label_en": "Commerce and retail",
+          "count": 3,
+          "pct": 3.57
+        },
+        {
+          "label_zh": "宗教与文化",
+          "label_en": "Religion and culture",
+          "count": 3,
+          "pct": 3.57
+        },
+        {
+          "label_zh": "社交与生活服务",
+          "label_en": "Social and local services",
+          "count": 3,
+          "pct": 3.57
+        },
+        {
+          "label_zh": "交通与地理空间",
+          "label_en": "Transport and geospatial services",
+          "count": 2,
+          "pct": 2.38
+        },
+        {
+          "label_zh": "教育与培训",
+          "label_en": "Education and training",
+          "count": 2,
+          "pct": 2.38
+        },
+        {
+          "label_zh": "旅游与住宿",
+          "label_en": "Travel and accommodation",
+          "count": 2,
+          "pct": 2.38
+        },
+        {
+          "label_zh": "通用或跨领域",
+          "label_en": "General or cross-domain",
+          "count": 2,
+          "pct": 2.38
+        },
+        {
+          "label_zh": "企业财税与会计",
+          "label_en": "Corporate finance, tax and accounting",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "体育与健身",
+          "label_en": "Sports and fitness",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "媒体出版与内容服务",
+          "label_en": "Media, publishing and content services",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "家庭生活服务",
+          "label_en": "Household services",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "广告与营销",
+          "label_en": "Advertising and marketing",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "建筑与设计服务",
+          "label_en": "Architecture and design services",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "文化娱乐服务",
+          "label_en": "Arts and entertainment",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "气象与环境信息",
+          "label_en": "Weather and environmental information",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "生命科学与药物研发",
+          "label_en": "Life sciences and drug discovery",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "能源与公用事业",
+          "label_en": "Energy and utilities",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "金融与保险",
+          "label_en": "Finance and insurance",
+          "count": 1,
+          "pct": 1.19
+        }
+      ]
+    },
+    "运行平台": {
+      "name_zh": "运行平台",
+      "name_en": "Target platforms",
+      "total_labels": 7,
+      "items": [
+        {
+          "label_zh": "Linux",
+          "label_en": "Linux",
+          "count": 43,
+          "pct": 51.19
+        },
+        {
+          "label_zh": "浏览器",
+          "label_en": "Web browser",
+          "count": 33,
+          "pct": 39.29
+        },
+        {
+          "label_zh": "Windows",
+          "label_en": "Windows",
+          "count": 5,
+          "pct": 5.95
+        },
+        {
+          "label_zh": "Android",
+          "label_en": "Android",
+          "count": 4,
+          "pct": 4.76
+        },
+        {
+          "label_zh": "HarmonyOS",
+          "label_en": "HarmonyOS",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "平台未注明",
+          "label_en": "Platform unspecified",
+          "count": 1,
+          "pct": 1.19
+        },
+        {
+          "label_zh": "不适用",
+          "label_en": "Not applicable",
+          "count": 3,
+          "pct": 3.57
+        }
+      ]
+    }
+  },
+  "top_tech_stack": [
+    {
+      "name": "Python",
+      "count": 37
+    },
+    {
+      "name": "Node.js",
+      "count": 34
+    },
+    {
+      "name": "Bash",
+      "count": 7
+    },
+    {
+      "name": "Git",
+      "count": 7
+    },
+    {
+      "name": "SQLite",
+      "count": 7
+    },
+    {
+      "name": "TypeScript",
+      "count": 7
+    },
+    {
+      "name": "Vite",
+      "count": 7
+    },
+    {
+      "name": "Go",
+      "count": 5
+    },
+    {
+      "name": "npm",
+      "count": 5
+    },
+    {
+      "name": "NumPy",
+      "count": 5
+    },
+    {
+      "name": "PostgreSQL",
+      "count": 5
+    },
+    {
+      "name": "Vue",
+      "count": 5
+    },
+    {
+      "name": "Chromium",
+      "count": 4
+    },
+    {
+      "name": "JDK",
+      "count": 4
+    },
+    {
+      "name": "Maven",
+      "count": 4
+    },
+    {
+      "name": "Android SDK",
+      "count": 3
+    },
+    {
+      "name": "FFmpeg",
+      "count": 3
+    },
+    {
+      "name": "Gradle",
+      "count": 3
+    },
+    {
+      "name": "Java",
+      "count": 3
+    },
+    {
+      "name": "PyTorch",
+      "count": 3
+    }
+  ],
+  "fig2b": {
+    "dims": {
+      "D1_primary": {
+        "dimension": "D1_primary",
+        "dimension_cn": "D1 任务主责角色",
+        "dimension_en": "Primary role",
+        "type": "single",
+        "values": {
+          "engineering_owner": {
+            "D": {
+              "count": 44,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 52.38
+            }
+          },
+          "qa_release_gatekeeper": {
+            "D": {
+              "count": 22,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 26.19
+            }
+          },
+          "domain_business_operator": {
+            "D": {
+              "count": 6,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 7.14
+            }
+          },
+          "product_design_requester": {
+            "D": {
+              "count": 11,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 13.1
+            }
+          },
+          "learner_explorer": {
+            "D": {
+              "count": 1,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 1.19
+            }
+          }
+        }
+      },
+      "D2_tech_depth": {
+        "dimension": "D2_tech_depth",
+        "dimension_cn": "D2 可观察技术介入层级",
+        "dimension_en": "Technical involvement",
+        "type": "single",
+        "values": {
+          "code_and_system": {
+            "D": {
+              "count": 21,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 25.0
+            }
+          },
+          "contract_and_mechanism": {
+            "D": {
+              "count": 54,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 64.29
+            }
+          },
+          "blackbox_outcome": {
+            "D": {
+              "count": 9,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 10.71
+            }
+          }
+        }
+      },
+      "D3_gating": {
+        "dimension": "D3_gating",
+        "dimension_cn": "D3 流程门控与授权粒度",
+        "dimension_en": "Advance limits on agent actions",
+        "type": "single",
+        "values": {
+          "strict_stage_gated": {
+            "D": {
+              "count": 45,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 53.57
+            }
+          },
+          "selective_milestone": {
+            "D": {
+              "count": 36,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 42.86
+            }
+          },
+          "broad_end_to_end": {
+            "D": {
+              "count": 3,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 3.57
+            }
+          }
+        }
+      },
+      "D4_env_constraint_driven": {
+        "dimension": "D4_env_constraint_driven",
+        "dimension_cn": "D4 环境硬约束驱动度",
+        "dimension_en": "Influence of environment constraints",
+        "type": "single",
+        "values": {
+          "yes": {
+            "D": {
+              "count": 2,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 2.38
+            }
+          },
+          "partial": {
+            "D": {
+              "count": 7,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 8.33
+            }
+          },
+          "no": {
+            "D": {
+              "count": 75,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 89.29
+            }
+          }
+        }
+      },
+      "D5a_spec_primary": {
+        "dimension": "D5a_spec_primary",
+        "dimension_cn": "D5a 需求投递主模式",
+        "dimension_en": "Main way of describing requirements",
+        "type": "single",
+        "values": {
+          "upfront_structured_spec": {
+            "D": {
+              "count": 5,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 5.95
+            }
+          },
+          "incremental_iterative": {
+            "D": {
+              "count": 77,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 91.67
+            }
+          },
+          "example_or_artifact_anchored": {
+            "D": {
+              "count": 0,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 0.0
+            }
+          },
+          "coarse_open_goal": {
+            "D": {
+              "count": 2,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 2.38
+            }
+          }
+        }
+      },
+      "D5b_guardrails": {
+        "dimension": "D5b_guardrails",
+        "dimension_cn": "D5b 负向边界与护栏",
+        "dimension_en": "Explicit restrictions",
+        "type": "single",
+        "values": {
+          "high_recurring": {
+            "D": {
+              "count": 70,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 83.33
+            }
+          },
+          "situational_selective": {
+            "D": {
+              "count": 14,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 16.67
+            }
+          },
+          "minimal_or_none": {
+            "D": {
+              "count": 0,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 0.0
+            }
+          }
+        }
+      },
+      "D6_epistemic_rigor": {
+        "dimension": "D6_epistemic_rigor",
+        "dimension_cn": "D6 实证核验与反臆测门槛",
+        "dimension_en": "Evidence required for acceptance",
+        "type": "single",
+        "values": {
+          "strict_raw_evidence_and_anti_overclaim": {
+            "D": {
+              "count": 65,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 77.38
+            }
+          },
+          "empirical_outcome_check": {
+            "D": {
+              "count": 18,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 21.43
+            }
+          },
+          "implicit_or_lightweight_acceptance": {
+            "D": {
+              "count": 1,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 1.19
+            }
+          }
+        }
+      },
+      "D1_values": {
+        "dimension": "D1_values",
+        "dimension_cn": "D1 职责角色（多选）",
+        "dimension_en": "Roles (multiple labels)",
+        "type": "multi",
+        "values": {
+          "engineering_owner": {
+            "D": {
+              "count": 62,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 73.81
+            }
+          },
+          "qa_release_gatekeeper": {
+            "D": {
+              "count": 60,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 71.43
+            }
+          },
+          "domain_business_operator": {
+            "D": {
+              "count": 20,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 23.81
+            }
+          },
+          "product_design_requester": {
+            "D": {
+              "count": 20,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 23.81
+            }
+          },
+          "learner_explorer": {
+            "D": {
+              "count": 2,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 2.38
+            }
+          }
+        }
+      },
+      "D4_division": {
+        "dimension": "D4_division",
+        "dimension_cn": "D4 执行与验证分工（多选）",
+        "dimension_en": "Execution and verification roles (multiple labels)",
+        "type": "multi",
+        "values": {
+          "user_local_or_device_exec": {
+            "D": {
+              "count": 14,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 16.67
+            }
+          },
+          "user_hands_on_edit": {
+            "D": {
+              "count": 6,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 7.14
+            }
+          },
+          "user_artifact_or_evidence_audit": {
+            "D": {
+              "count": 74,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 88.1
+            }
+          },
+          "user_blackbox_ux_check": {
+            "D": {
+              "count": 35,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 41.67
+            }
+          },
+          "external_tool_or_reviewer_relay": {
+            "D": {
+              "count": 3,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 3.57
+            }
+          },
+          "delegated_verification": {
+            "D": {
+              "count": 5,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 5.95
+            }
+          }
+        }
+      },
+      "D5a_spec_values": {
+        "dimension": "D5a_spec_values",
+        "dimension_cn": "D5a 需求投递方式（多选）",
+        "dimension_en": "Ways of describing requirements (multiple labels)",
+        "type": "multi",
+        "values": {
+          "upfront_structured_spec": {
+            "D": {
+              "count": 22,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 26.19
+            }
+          },
+          "incremental_iterative": {
+            "D": {
+              "count": 81,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 96.43
+            }
+          },
+          "example_or_artifact_anchored": {
+            "D": {
+              "count": 63,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 75.0
+            }
+          },
+          "coarse_open_goal": {
+            "D": {
+              "count": 6,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 7.14
+            }
+          }
+        }
+      },
+      "D7_register": {
+        "dimension": "D7_register",
+        "dimension_cn": "D7 可观察沟通语域（多选）",
+        "dimension_en": "Communication styles (multiple labels)",
+        "type": "multi",
+        "values": {
+          "protocolized_structured": {
+            "D": {
+              "count": 54,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 64.29
+            }
+          },
+          "terse_telegraphic": {
+            "D": {
+              "count": 5,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 5.95
+            }
+          },
+          "conversational_colloquial": {
+            "D": {
+              "count": 54,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 64.29
+            }
+          },
+          "polite_or_affirming_buffer": {
+            "D": {
+              "count": 12,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 14.29
+            }
+          },
+          "bimodal_register_shift": {
+            "D": {
+              "count": 0,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 0.0
+            }
+          },
+          "affect_neutral_under_friction": {
+            "D": {
+              "count": 77,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 91.67
+            }
+          },
+          "programmatic_or_factual_challenge": {
+            "D": {
+              "count": 22,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 26.19
+            }
+          },
+          "explicit_emotional_frustration": {
+            "D": {
+              "count": 0,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 0.0
+            }
+          },
+          "prompt_mediation_suspected": {
+            "D": {
+              "count": 0,
+              "valid_n": 84,
+              "unknown": 0,
+              "pct": 0.0
+            }
+          }
+        }
+      }
+    },
+    "unique_combos_D": 26,
+    "top_combos_D": [
+      {
+        "tuple": [
+          "engineering_owner",
+          "code_and_system",
+          "strict_stage_gated",
+          "strict_raw_evidence_and_anti_overclaim"
+        ],
+        "count": 15
+      },
+      {
+        "tuple": [
+          "engineering_owner",
+          "contract_and_mechanism",
+          "strict_stage_gated",
+          "strict_raw_evidence_and_anti_overclaim"
+        ],
+        "count": 12
+      },
+      {
+        "tuple": [
+          "qa_release_gatekeeper",
+          "contract_and_mechanism",
+          "strict_stage_gated",
+          "strict_raw_evidence_and_anti_overclaim"
+        ],
+        "count": 11
+      },
+      {
+        "tuple": [
+          "qa_release_gatekeeper",
+          "contract_and_mechanism",
+          "selective_milestone",
+          "strict_raw_evidence_and_anti_overclaim"
+        ],
+        "count": 8
+      },
+      {
+        "tuple": [
+          "engineering_owner",
+          "contract_and_mechanism",
+          "selective_milestone",
+          "strict_raw_evidence_and_anti_overclaim"
+        ],
+        "count": 6
+      },
+      {
+        "tuple": [
+          "engineering_owner",
+          "contract_and_mechanism",
+          "selective_milestone",
+          "empirical_outcome_check"
+        ],
+        "count": 4
+      }
+    ]
+  },
+  "fig2c": {
+    "env": {
+      "total_cases": 84,
+      "multi_workspace": 4,
+      "with_companion_services": 15,
+      "with_release_file_events": 45,
+      "total_envs_dist": {
+        "1": 66,
+        "2": 12,
+        "3": 5,
+        "4": 1
+      },
+      "workspace_count_dist": {
+        "1": 80,
+        "2": 3,
+        "3": 1
+      },
+      "service_count_dist": {
+        "0": 69,
+        "1": 11,
+        "2": 3,
+        "3": 1
+      },
+      "workspace_os_dist": {
+        "Linux": 84
+      },
+      "release_file_total_events": 173
+    },
+    "v6_layers": {
+      "D": {
+        "tasks": 84,
+        "total_turns": 970,
+        "avg_turns": 11.55,
+        "median_turns": 11,
+        "max_turns": 35,
+        "total_atoms": 1252,
+        "avg_atoms": 14.9,
+        "total_chains": 1232,
+        "total_revisions": 20,
+        "tasks_with_revisions": 10,
+        "total_returns": 243,
+        "tasks_with_returns": 65,
+        "total_abab": 93,
+        "tasks_with_abab": 20,
+        "turn_buckets": {
+          "1-5": 13,
+          "6-10": 25,
+          "11-15": 28,
+          "16-20": 14,
+          "21+": 4
+        }
+      }
+    },
+    "original_turns": {
+      "total_turns": 1287,
+      "median_turns": 13,
+      "turn_buckets": {
+        "1-5": 12,
+        "6-10": 19,
+        "11-15": 21,
+        "16-20": 14,
+        "21+": 18
+      }
+    }
+  },
+  "rigor": {
+    "manual_v6_19": {
+      "version": "v6.19",
+      "d_cards": 1252,
+      "d_criteria": 2942,
+      "d_scenarios": 4781
+    }
+  }
+}

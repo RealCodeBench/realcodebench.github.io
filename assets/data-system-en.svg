@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="956.25" viewBox="0 0 1700 956.25" lang="en" stroke-linejoin="round" stroke-linecap="round" font-family="Georgia, Times New Roman, serif"><title>RealCodeBench — Benchmark scenario</title><defs>
+<linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fffefa"/><stop offset="1" stop-color="#fff5e4"/></linearGradient>
+<linearGradient id="amber" x2="0" y2="1"><stop stop-color="#ffe9ad"/><stop offset="1" stop-color="#f4af54"/></linearGradient>
+<linearGradient id="plum" x2="0" y2="1"><stop stop-color="#8d456e"/><stop offset="1" stop-color="#682949"/></linearGradient>
+<linearGradient id="blue" x2="0" y2="1"><stop stop-color="#596db0"/><stop offset="1" stop-color="#344987"/></linearGradient>
+<linearGradient id="jade" x2="0" y2="1"><stop stop-color="#428980"/><stop offset="1" stop-color="#1c615f"/></linearGradient>
+<linearGradient id="glass" x2="0" y2="1"><stop stop-color="#e4faf8"/><stop offset="1" stop-color="#a9d9cf"/></linearGradient>
+<linearGradient id="shirt" x2="0" y2="1"><stop stop-color="#d087a4"/><stop offset="1" stop-color="#904668"/></linearGradient>
+<linearGradient id="indigo" x2="0" y2="1"><stop stop-color="#e7ebfd"/><stop offset="1" stop-color="#bfcaf2"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="1700" height="956.25" rx="0" fill="white" stroke="none" stroke-width="2" />
+<path d="M23 49H638M1062 49H1677" fill="none" stroke="#8796a0" stroke-width="1.6" />
+<text x="850" y="63" font-size="43" font-weight="700" fill="#163332" text-anchor="middle" >RealCodeBench</text>
+<g transform="translate(0 82) ">
+<rect x="20" y="44" width="490" height="712" rx="24" fill="#f0f1fa" stroke="none" stroke-width="2" />
+<rect x="38" y="14" width="454" height="58" rx="29" fill="url(#blue)" stroke="none" stroke-width="2" />
+<text x="265" y="54" font-size="29" font-weight="700" fill="white" text-anchor="middle" >(a) Engineering task</text>
+<rect x="530" y="44" width="640" height="712" rx="24" fill="#f9eff5" stroke="none" stroke-width="2" />
+<rect x="548" y="14" width="604" height="58" rx="29" fill="url(#plum)" stroke="none" stroke-width="2" />
+<text x="850" y="54" font-size="29" font-weight="700" fill="white" text-anchor="middle" >(b) User &amp; interaction</text>
+<rect x="1190" y="44" width="490" height="712" rx="24" fill="#edf6f2" stroke="none" stroke-width="2" />
+<rect x="1208" y="14" width="454" height="58" rx="29" fill="url(#jade)" stroke="none" stroke-width="2" />
+<text x="1435" y="54" font-size="29" font-weight="700" fill="white" text-anchor="middle" >(c) Execution environment</text>
+<text x="54" y="118" font-size="28" font-weight="700" fill="#202638" text-anchor="start" >Five-dimensional task profile</text>
+<rect x="125" y="138" width="354" height="43" rx="12" fill="#e0e4f6" stroke="none" stroke-width="2" />
+<text x="142" y="168" font-size="25" font-weight="600" fill="#202638" text-anchor="start" >Engineering role</text>
+<g transform="translate(82 159) ">
+<circle cx="0" cy="-10" r="10" fill="url(#indigo)" stroke="#344987" stroke-width="3"/>
+<path d="M-20 18C-19 -2 19 -2 20 18L13 18C12 6 -12 6 -13 18Z" fill="#6b80c5" stroke="#344987" stroke-width="3" />
+</g>
+<rect x="125" y="193" width="354" height="43" rx="12" fill="#e0e4f6" stroke="none" stroke-width="2" />
+<text x="142" y="223" font-size="25" font-weight="600" fill="#202638" text-anchor="start" >Development platform</text>
+<g transform="translate(82 214) ">
+<rect x="-25" y="-18" width="50" height="36" rx="5" fill="#fff" stroke="#344987" stroke-width="3" />
+<path d="M-24 -8H24M-13 -1L-18 5L-13 11M13 -1L18 5L13 11M3 -2L-3 12" fill="none" stroke="#344987" stroke-width="3" />
+<circle cx="-18" cy="-13" r="1.7" fill="#344987" stroke="none" stroke-width="2.5"/>
+<circle cx="-12" cy="-13" r="1.7" fill="#344987" stroke="none" stroke-width="2.5"/>
+</g>
+<rect x="125" y="248" width="354" height="43" rx="12" fill="#e0e4f6" stroke="none" stroke-width="2" />
+<text x="142" y="278" font-size="25" font-weight="600" fill="#202638" text-anchor="start" >Deliverable</text>
+<g transform="translate(82 269) ">
+<path d="M-17 -21H5L17 -9V21H-17Z" fill="url(#indigo)" stroke="#344987" stroke-width="3" />
+<path d="M5 -20V-9H16M-8 4L-2 10L10 -2" fill="none" stroke="#344987" stroke-width="3.4" />
+</g>
+<rect x="125" y="303" width="354" height="43" rx="12" fill="#e0e4f6" stroke="none" stroke-width="2" />
+<text x="142" y="333" font-size="25" font-weight="600" fill="#202638" text-anchor="start" >Runtime platform</text>
+<g transform="translate(82 324) ">
+<rect x="-26" y="-18" width="41" height="30" rx="4" fill="#fff" stroke="#344987" stroke-width="3" />
+<path d="M-5 13V19M-15 19H3" fill="none" stroke="#344987" stroke-width="3" />
+<rect x="10" y="-8" width="15" height="28" rx="3" fill="url(#indigo)" stroke="#344987" stroke-width="3" />
+<circle cx="17" cy="15" r="1.5" fill="#344987" stroke="none" stroke-width="2.5"/>
+</g>
+<rect x="125" y="358" width="354" height="43" rx="12" fill="#e0e4f6" stroke="none" stroke-width="2" />
+<text x="142" y="388" font-size="25" font-weight="600" fill="#202638" text-anchor="start" >Application domain</text>
+<g transform="translate(82 379) ">
+<path d="M-9 -10V-18H9V-10" fill="none" stroke="#344987" stroke-width="3" />
+<rect x="-23" y="-11" width="46" height="30" rx="5" fill="url(#indigo)" stroke="#344987" stroke-width="3" />
+<path d="M-22 1H22M0 -2V6" fill="none" stroke="#344987" stroke-width="3" />
+</g>
+<g transform="translate(58 441) ">
+<rect x="16" y="18" width="404" height="255" rx="14" fill="#c4cdeb" stroke="#344987" stroke-width="1.6" transform="rotate(2 210 137)"/>
+<rect x="-6" y="10" width="404" height="253" rx="14" fill="#e2e7f9" stroke="#344987" stroke-width="1.6" transform="rotate(-3 202 137)"/>
+<rect x="0" y="0" width="404" height="249" rx="14" fill="#fffdfb" stroke="#344987" stroke-width="2" />
+<path d="M1 14Q1 1 15 1H389Q403 1 403 14V55H1Z" fill="#ffebcb" stroke="none" stroke-width="2.5" />
+<text x="22" y="38" font-size="30" font-weight="700" fill="#202638" text-anchor="start" >Task specification</text>
+<path d="M347 18L355 -13C360 -33 386 -26 381 -7L371 28Q369 37 360 35Q352 33 354 24L362 -4" fill="none" stroke="#344987" stroke-width="3.6" />
+<rect x="30" y="83" width="10" height="10" rx="2" fill="#344987" stroke="none" stroke-width="2" />
+<text x="58" y="97" font-size="27" font-weight="400" fill="#202638" text-anchor="start" >Goal</text>
+<rect x="30" y="126" width="10" height="10" rx="2" fill="#344987" stroke="none" stroke-width="2" />
+<text x="58" y="140" font-size="27" font-weight="400" fill="#202638" text-anchor="start" >Initial state</text>
+<rect x="30" y="169" width="10" height="10" rx="2" fill="#344987" stroke="none" stroke-width="2" />
+<text x="58" y="183" font-size="27" font-weight="400" fill="#202638" text-anchor="start" >Constraints</text>
+<rect x="30" y="212" width="10" height="10" rx="2" fill="#344987" stroke="none" stroke-width="2" />
+<text x="58" y="226" font-size="27" font-weight="400" fill="#202638" text-anchor="start" >Acceptance criteria</text>
+</g>
+<rect x="548" y="93" width="604" height="109" rx="18" fill="#fffafd" stroke="#743259" stroke-width="1.6" stroke-dasharray="6 6"/>
+<text x="571" y="134" font-size="30" font-weight="700" fill="#743259" text-anchor="start" >Latent user state</text>
+<text x="1129" y="133" font-size="23" font-weight="400" fill="#74546a" text-anchor="end" >Hidden from the agent</text>
+<text x="571" y="177" font-size="24" font-weight="400" fill="#202638" text-anchor="start" >Goals, preferences and background knowledge</text>
+<path d="M590 203V245" fill="none" stroke="#743259" stroke-width="3" />
+<path d="M581 237L590 253L599 237Z" fill="#743259" stroke="none" stroke-width="2.5" />
+<text x="870" y="236" font-size="25" font-weight="700" fill="#743259" text-anchor="middle" >Users reveal requirements over time</text>
+<rect x="548" y="255" width="604" height="209" rx="17" fill="#f6e5ef" stroke="#743259" stroke-width="1.6" />
+<text x="570" y="293" font-size="25" font-weight="700" fill="#743259" text-anchor="start" >Observable interaction</text>
+<text x="1130" y="293" font-size="21" font-weight="400" fill="#634559" text-anchor="end" >Style and shared context</text>
+<g transform="translate(566 311) scale(.81)">
+<ellipse cx="57" cy="118" rx="68" ry="12" fill="#dfbfd2"/>
+<circle cx="11" cy="29" r="18" fill="#502a43" stroke="#46223b" stroke-width="2"/>
+<path d="M36 48L32 70L55 83L58 61Q82 69 81 45L90 43L81 31Q78 1 44 4Q17 8 22 30Z" fill="#ffdfbf" stroke="#53283f" stroke-width="2.6" />
+<path d="M55 4Q23 -6 14 24Q10 47 34 59L42 45Q29 36 38 30Q44 27 47 37Q67 29 65 13Q72 24 79 21Q76 4 55 4Z" fill="#502a43" stroke="#53283f" stroke-width="2.6" />
+<path d="M21 30Q23 11 47 9M3 25Q10 14 16 20" fill="none" stroke="#95567b" stroke-width="3" />
+<circle cx="72" cy="33" r="2.4" fill="#502a43" stroke="none" stroke-width="2.5"/>
+<path d="M67 26L73 25M80 50Q74 51 73 47" fill="none" stroke="#53283f" stroke-width="1.9" />
+<path d="M-1 116Q1 74 31 65L55 78L61 69Q82 80 82 111L80 116Z" fill="url(#shirt)" stroke="#53283f" stroke-width="2.6" />
+<path d="M69 99L98 102L111 75L122 82L109 118L74 119" fill="url(#shirt)" stroke="#53283f" stroke-width="2.6" />
+<path d="M111 75L117 59Q119 56 122 67L144 57Q149 57 145 63L133 76L122 82Z" fill="#ffdfbf" stroke="#53283f" stroke-width="2.1" />
+<path d="M96 33l11 -5M97 43h10" fill="none" stroke="#53283f" stroke-width="2.6" />
+</g>
+<text x="852" y="330" font-size="21" font-weight="600" fill="#743259" text-anchor="middle" >Make or revise requests</text>
+<path d="M706 369H998" fill="none" stroke="#743259" stroke-width="3.4" />
+<path d="M984 361l17 8l-17 8Z" fill="#743259" stroke="none" stroke-width="2.5" />
+<text x="852" y="359" font-size="20" font-weight="600" fill="#743259" text-anchor="middle" >Clarify or give feedback</text>
+<path d="M706 425H998" fill="none" stroke="#175759" stroke-width="3.4" />
+<path d="M720 417l-17 8l17 8Z" fill="#175759" stroke="none" stroke-width="2.5" />
+<text x="852" y="415" font-size="22" font-weight="600" fill="#175759" text-anchor="middle" >Ask or report progress</text>
+<g transform="translate(1068 369) ">
+<g transform="translate(0 0) scale(0.91)">
+<ellipse cx="0" cy="52" rx="69" ry="9" fill="#94c7b8" opacity=".34"/>
+<path d="M-11 25L-15 46H15L11 25Z" fill="#88bcb9" stroke="#175759" stroke-width="3" />
+<path d="M-31 50Q-30 44 -23 44H23Q30 44 31 50Z" fill="#ecfff9" stroke="#175759" stroke-width="3" />
+<rect x="-56" y="-45" width="112" height="79" rx="9" fill="#f6fffc" stroke="#175759" stroke-width="3" />
+<rect x="-48" y="-37" width="96" height="59" rx="5" fill="url(#jade)" stroke="none" stroke-width="2" />
+<circle cx="0" cy="28" r="2" fill="#175759" stroke="none" stroke-width="2.5"/>
+</g>
+<path d="M-28 -24L-14 -14L-28 -4M-6 -3H14" fill="none" stroke="#fff" stroke-width="5" />
+<path d="M30 -48L35 -58M41 -45L51 -51M16 -49V-56" fill="none" stroke="#175759" stroke-width="3" />
+</g>
+<rect x="568" y="418" width="100" height="36" rx="18" fill="#fff" stroke="#743259" stroke-width="1.6" />
+<text x="618" y="443" font-size="23" font-weight="600" fill="#743259" text-anchor="middle" >User</text>
+<rect x="1018" y="418" width="100" height="36" rx="18" fill="#fff" stroke="#175759" stroke-width="1.6" />
+<text x="1068" y="443" font-size="23" font-weight="600" fill="#175759" text-anchor="middle" >Agent</text>
+<rect x="548" y="476" width="604" height="237" rx="17" fill="#fffafd" stroke="#cbadbf" stroke-width="1.6" />
+<text x="568" y="508" font-size="25" font-weight="700" fill="#743259" text-anchor="start" >Interleaved intents (illustration)</text>
+<text x="1078" y="508" font-size="22" font-weight="500" fill="#664c61" text-anchor="end" >Turns</text>
+<path d="M1089 500H1130m-9 -7l9 7 -9 7" fill="none" stroke="#664c61" stroke-width="2.5" />
+<text x="589" y="540" font-size="21" font-weight="600" fill="#674960" text-anchor="middle" >1</text>
+<rect x="644" y="520" width="64" height="144" rx="10" fill="#f5eaf1" stroke="none" stroke-width="2" />
+<text x="676" y="540" font-size="21" font-weight="600" fill="#674960" text-anchor="middle" >2</text>
+<text x="763" y="540" font-size="21" font-weight="600" fill="#674960" text-anchor="middle" >3</text>
+<rect x="818" y="520" width="64" height="144" rx="10" fill="#f5eaf1" stroke="none" stroke-width="2" />
+<text x="850" y="540" font-size="21" font-weight="600" fill="#674960" text-anchor="middle" >4</text>
+<text x="937" y="540" font-size="21" font-weight="600" fill="#674960" text-anchor="middle" >5</text>
+<rect x="992" y="520" width="64" height="144" rx="10" fill="#f5eaf1" stroke="none" stroke-width="2" />
+<text x="1024" y="540" font-size="21" font-weight="600" fill="#674960" text-anchor="middle" >6</text>
+<text x="1111" y="540" font-size="21" font-weight="600" fill="#674960" text-anchor="middle" >7</text>
+<path d="M589 564H676" fill="none" stroke="#743259" stroke-width="4.5" />
+<path d="M676 564H850" fill="none" stroke="#743259" stroke-width="3.5" stroke-dasharray="7 7"/>
+<path d="M850 564H937" fill="none" stroke="#743259" stroke-width="4.5" />
+<path d="M937 564H1024" fill="none" stroke="#743259" stroke-width="4.5" />
+<path d="M1024 564H1111" fill="none" stroke="#743259" stroke-width="4.5" />
+<circle cx="589" cy="564" r="17" fill="#f7d9e9" stroke="#743259" stroke-width="2.5"/>
+<text x="589" y="572" font-size="23" font-weight="700" fill="#743259" text-anchor="middle" font-family="Times New Roman, Times, serif">A</text>
+<circle cx="676" cy="564" r="17" fill="#f7d9e9" stroke="#743259" stroke-width="2.5"/>
+<text x="676" y="572" font-size="23" font-weight="700" fill="#743259" text-anchor="middle" font-family="Times New Roman, Times, serif">A</text>
+<circle cx="850" cy="564" r="17" fill="#f7d9e9" stroke="#743259" stroke-width="2.5"/>
+<text x="850" y="572" font-size="23" font-weight="700" fill="#743259" text-anchor="middle" font-family="Times New Roman, Times, serif">A</text>
+<circle cx="937" cy="564" r="18" fill="url(#plum)" stroke="#743259" stroke-width="2.5"/>
+<text x="937" y="572" font-size="23" font-weight="700" fill="#fff" text-anchor="middle" font-family="Times New Roman, Times, serif">A′</text>
+<circle cx="1024" cy="564" r="18" fill="url(#plum)" stroke="#743259" stroke-width="2.5"/>
+<text x="1024" y="572" font-size="23" font-weight="700" fill="#fff" text-anchor="middle" font-family="Times New Roman, Times, serif">A′</text>
+<circle cx="1111" cy="564" r="18" fill="url(#plum)" stroke="#743259" stroke-width="2.5"/>
+<text x="1111" y="572" font-size="23" font-weight="700" fill="#fff" text-anchor="middle" font-family="Times New Roman, Times, serif">A′</text>
+<path d="M676 605H763" fill="none" stroke="#96500c" stroke-width="4.5" />
+<path d="M763 605H937" fill="none" stroke="#96500c" stroke-width="3.5" stroke-dasharray="7 7"/>
+<path d="M937 605H1111" fill="none" stroke="#96500c" stroke-width="3.5" stroke-dasharray="7 7"/>
+<rect x="659" y="588" width="34" height="34" rx="7" fill="url(#amber)" stroke="#96500c" stroke-width="2.4" />
+<text x="676" y="613" font-size="23" font-weight="700" fill="#96500c" text-anchor="middle" font-family="Times New Roman, Times, serif">B</text>
+<rect x="746" y="588" width="34" height="34" rx="7" fill="url(#amber)" stroke="#96500c" stroke-width="2.4" />
+<text x="763" y="613" font-size="23" font-weight="700" fill="#96500c" text-anchor="middle" font-family="Times New Roman, Times, serif">B</text>
+<rect x="920" y="588" width="34" height="34" rx="7" fill="url(#amber)" stroke="#96500c" stroke-width="2.4" />
+<text x="937" y="613" font-size="23" font-weight="700" fill="#96500c" text-anchor="middle" font-family="Times New Roman, Times, serif">B</text>
+<rect x="1094" y="588" width="34" height="34" rx="7" fill="url(#amber)" stroke="#96500c" stroke-width="2.4" />
+<text x="1111" y="613" font-size="23" font-weight="700" fill="#96500c" text-anchor="middle" font-family="Times New Roman, Times, serif">B</text>
+<path d="M763 646H850" fill="none" stroke="#176761" stroke-width="4.5" />
+<path d="M850 646H1024" fill="none" stroke="#176761" stroke-width="3.5" stroke-dasharray="7 7"/>
+<path d="M1024 646H1111" fill="none" stroke="#176761" stroke-width="4.5" />
+<path d="M743 646l10 -17h20l10 17 -10 17h-20Z" fill="url(#glass)" stroke="#176761" stroke-width="2.5" />
+<text x="763" y="654" font-size="23" font-weight="700" fill="#176761" text-anchor="middle" font-family="Times New Roman, Times, serif">C</text>
+<path d="M830 646l10 -17h20l10 17 -10 17h-20Z" fill="url(#glass)" stroke="#176761" stroke-width="2.5" />
+<text x="850" y="654" font-size="23" font-weight="700" fill="#176761" text-anchor="middle" font-family="Times New Roman, Times, serif">C</text>
+<path d="M1004 646l10 -17h20l10 17 -10 17h-20Z" fill="url(#glass)" stroke="#176761" stroke-width="2.5" />
+<text x="1024" y="654" font-size="23" font-weight="700" fill="#176761" text-anchor="middle" font-family="Times New Roman, Times, serif">C</text>
+<path d="M1091 646l10 -17h20l10 17 -10 17h-20Z" fill="url(#glass)" stroke="#176761" stroke-width="2.5" />
+<text x="1111" y="654" font-size="23" font-weight="700" fill="#176761" text-anchor="middle" font-family="Times New Roman, Times, serif">C</text>
+<path d="M570 670H1130" fill="none" stroke="#e0cddb" stroke-width="1.5" />
+<text x="573" y="700" font-size="22" font-weight="600" fill="#743259" text-anchor="start" >A → A′  Revision</text>
+<path d="M867 692H920" fill="none" stroke="#63516c" stroke-width="3.5" stroke-dasharray="6 6"/>
+<text x="932" y="700" font-size="22" font-weight="500" fill="#59445e" text-anchor="start" >Resumed later</text>
+<text x="850" y="743" font-size="23" font-weight="400" fill="#624459" text-anchor="middle" font-style="italic">Goals may evolve across turns.</text>
+<text x="1376" y="158" font-size="23.8" font-weight="700" fill="#175759" text-anchor="start" >Workspace structure</text>
+<text x="1376" y="193" font-size="25" font-weight="500" fill="#202638" text-anchor="start" >&amp; initial state</text>
+<g transform="translate(1286 163) ">
+<ellipse cx="0" cy="60" rx="74" ry="9" fill="#94c7b8" opacity=".34"/>
+<path d="M0 12V32M-43 45V32H43V45" fill="none" stroke="#175759" stroke-width="3" />
+<rect x="-60" y="39" width="34" height="24" rx="3" fill="#fff" stroke="#175759" stroke-width="2.2" />
+<path d="M-53 47h20M-53 54h12" fill="none" stroke="#175759" stroke-width="1.6" />
+<rect x="26" y="39" width="34" height="24" rx="3" fill="#fff" stroke="#175759" stroke-width="2.2" />
+<path d="M33 47h20M33 54h12" fill="none" stroke="#175759" stroke-width="1.6" />
+<path d="M-54 0V-43Q-54 -51 -45 -51H-18L-9 -41H42Q50 -41 50 -30V6Z" fill="#ffd78a" stroke="#934e18" stroke-width="2.8" />
+<path d="M-12 -16L-7 -54L30 -49L43 -35L37 -6Z" fill="#fffdf8" stroke="#175759" stroke-width="2.4" />
+<path d="M30 -49L28 -37L43 -35M0 -42L18 -40M-1 -34L20 -31" fill="none" stroke="#175759" stroke-width="1.9" />
+<path d="M-49 -24H51Q60 -24 57 -14L49 13Q47 19 39 19H-39Q-48 19 -49 13L-57 -14Q-60 -24 -49 -24Z" fill="url(#amber)" stroke="#824616" stroke-width="2.9" />
+<path d="M-45 -14H-16" fill="none" stroke="#fff2ca" stroke-width="4" />
+</g>
+<path d="M1213 246H1657" fill="none" stroke="#7b9d99" stroke-width="1.6" stroke-dasharray="5 6"/>
+<text x="1376" y="323" font-size="23.8" font-weight="700" fill="#175759" text-anchor="start" >External dependencies</text>
+<text x="1376" y="358" font-size="25" font-weight="500" fill="#202638" text-anchor="start" >&amp; services</text>
+<g transform="translate(1286 328) ">
+<ellipse cx="0" cy="53" rx="64" ry="9" fill="#94c7b8" opacity=".34"/>
+<path d="M-54 -7L-16 28M54 -7L16 28M0 -21V20" fill="none" stroke="#175759" stroke-width="3" />
+<rect x="-76" y="-47" width="44" height="42" rx="8" fill="white" stroke="#175759" stroke-width="2.5" />
+<rect x="-22" y="-61" width="44" height="42" rx="8" fill="white" stroke="#175759" stroke-width="2.5" />
+<rect x="32" y="-47" width="44" height="42" rx="8" fill="white" stroke="#175759" stroke-width="2.5" />
+<path d="M-66 -32V-18C-66 -11 -42 -11 -42 -18V-32Z" fill="#92cfc5" stroke="#175759" stroke-width="2" />
+<ellipse cx="-54" cy="-32" rx="12" ry="5" fill="#dbf9f5" stroke="#175759" stroke-width="2"/>
+<path d="M-66 -25Q-54 -18 -42 -25" fill="none" stroke="#175759" stroke-width="1.8" />
+<path d="M0 -54V-50" fill="none" stroke="#175759" stroke-width="5" transform="rotate(0 0 -40)"/>
+<path d="M0 -54V-50" fill="none" stroke="#175759" stroke-width="5" transform="rotate(45 0 -40)"/>
+<path d="M0 -54V-50" fill="none" stroke="#175759" stroke-width="5" transform="rotate(90 0 -40)"/>
+<path d="M0 -54V-50" fill="none" stroke="#175759" stroke-width="5" transform="rotate(135 0 -40)"/>
+<path d="M0 -54V-50" fill="none" stroke="#175759" stroke-width="5" transform="rotate(180 0 -40)"/>
+<path d="M0 -54V-50" fill="none" stroke="#175759" stroke-width="5" transform="rotate(225 0 -40)"/>
+<path d="M0 -54V-50" fill="none" stroke="#175759" stroke-width="5" transform="rotate(270 0 -40)"/>
+<path d="M0 -54V-50" fill="none" stroke="#175759" stroke-width="5" transform="rotate(315 0 -40)"/>
+<circle cx="0" cy="-40" r="11" fill="#89c2b8" stroke="#175759" stroke-width="2"/>
+<circle cx="0" cy="-40" r="4" fill="white" stroke="#175759" stroke-width="1.6"/>
+<path d="M48 -21H44Q35 -28 46 -31Q53 -44 62 -32Q75 -26 64 -21H61M54 -14V-26M49 -21L54 -26L59 -21" fill="none" stroke="#175759" stroke-width="2.3" />
+<path d="M-27 54Q-48 53 -45 39Q-45 26 -31 26Q-26 11 -14 17Q-1 -4 17 9Q27 13 29 25Q47 23 47 40Q46 54 29 54Z" fill="url(#glass)" stroke="#175759" stroke-width="3" />
+</g>
+<path d="M1213 411H1657" fill="none" stroke="#7b9d99" stroke-width="1.6" stroke-dasharray="5 6"/>
+<text x="1376" y="488" font-size="23.8" font-weight="700" fill="#175759" text-anchor="start" >Machine &amp; platform</text>
+<text x="1376" y="523" font-size="25" font-weight="500" fill="#202638" text-anchor="start" >configuration</text>
+<g transform="translate(1286 493) ">
+<g transform="translate(-11 0) scale(1.03)">
+<ellipse cx="0" cy="52" rx="69" ry="9" fill="#94c7b8" opacity=".34"/>
+<path d="M-11 25L-15 46H15L11 25Z" fill="#88bcb9" stroke="#175759" stroke-width="3" />
+<path d="M-31 50Q-30 44 -23 44H23Q30 44 31 50Z" fill="#ecfff9" stroke="#175759" stroke-width="3" />
+<rect x="-56" y="-45" width="112" height="79" rx="9" fill="#f6fffc" stroke="#175759" stroke-width="3" />
+<rect x="-48" y="-37" width="96" height="59" rx="5" fill="url(#jade)" stroke="none" stroke-width="2" />
+<circle cx="0" cy="28" r="2" fill="#175759" stroke="none" stroke-width="2.5"/>
+</g>
+<path d="M-29 -22L-42 -10L-29 2M8 -22L21 -10L8 2M-6 -26L-16 6" fill="none" stroke="white" stroke-width="4.4" />
+<rect x="33" y="-19" width="34" height="66" rx="6" fill="#fbfffa" stroke="#175759" stroke-width="3" />
+<rect x="38" y="-11" width="24" height="47" rx="2" fill="url(#glass)" stroke="none" stroke-width="2" />
+<circle cx="50" cy="41" r="2" fill="#175759" stroke="none" stroke-width="2.5"/>
+</g>
+<path d="M1213 576H1657" fill="none" stroke="#7b9d99" stroke-width="1.6" stroke-dasharray="5 6"/>
+<text x="1376" y="653" font-size="23.8" font-weight="700" fill="#175759" text-anchor="start" >Environment events</text>
+<text x="1376" y="688" font-size="25" font-weight="500" fill="#202638" text-anchor="start" >&amp; state changes</text>
+<g transform="translate(1286 658) ">
+<g transform="translate(-43 -6) ">
+<ellipse cx="0" cy="40" rx="35" ry="9" fill="#94c7b8" opacity=".34"/>
+<path d="M-26 -36H6L26 -16V36H-26Z" fill="url(#glass)" stroke="#175759" stroke-width="2.7" />
+<path d="M6 -36V-16H26M-15 -5H12M-15 6H6M-15 17H-2" fill="none" stroke="#175759" stroke-width="2.7" />
+</g>
+<g transform="translate(43 6) ">
+<ellipse cx="0" cy="40" rx="35" ry="9" fill="#94c7b8" opacity=".34"/>
+<path d="M-26 -36H6L26 -16V36H-26Z" fill="url(#amber)" stroke="#86461b" stroke-width="2.7" />
+<path d="M6 -36V-16H26M-15 -5H12M-15 6H6M-15 17H-2" fill="none" stroke="#86461b" stroke-width="2.7" />
+</g>
+<path d="M-12 -6H0V-15L14 0L0 15V6H-12Z" fill="#bd6819" stroke="none" stroke-width="2.5" />
+<path d="M34 -41L31 -52M48 -40L54 -52M62 -33L74 -39" fill="none" stroke="#ae5e1b" stroke-width="3.7" />
+</g>
+<path d="M21 785H1679" fill="none" stroke="#7f9491" stroke-width="2" />
+<text x="32" y="834" font-size="29" font-weight="700" fill="#213c3a" text-anchor="start" >Benchmark scenario</text>
+<text x="960" y="834" font-size="29" font-weight="500" fill="#213c3a" text-anchor="middle" >Engineering task  ×  User &amp; interaction  ×  Execution environment</text>
+</g>
+</svg>

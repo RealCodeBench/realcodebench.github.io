@@ -1,0 +1,30 @@
+How does RealCodeBench evaluate coding agents?
+
+00:00–00:04  The benchmark
+RealCodeBench covers 84 coding tasks.
+
+00:04–00:10  How developers design tasks with AI
+Developers work with AI to turn problems from their own projects into tasks. They supply a starting workspace, a dialogue history, individual requirements and a test manual.
+
+00:10–00:17  Turn 1 · Switch languages
+In Briarleaf, a bilingual herbarium, a simulated user asks whether the page remembers a language choice after a reload. The agent switches from English to Simplified Chinese and back. After each switch it reloads the page and checks the catalog heading and the text in the reopened language dialog. In Chinese, the heading should read “植物标本目录” and the dialog title should read “界面语言设置”.
+
+00:17–00:22  Turn 2 · Capture screenshots
+The user also asks for three screenshots in one browser session. From the curator view, the agent opens the language dialog and selects Simplified Chinese. It captures the open dialog, then the catalog and curator view in Chinese.
+
+00:22–00:29  Turn 5 · Return to the language check
+The user asks to test both directions again, this time without the browser cache. The agent switches to Chinese and back to English. Each time it checks the actual text before and after a hard reload.
+
+00:29–00:35  Turns 11 and 12 · Rerun the tests and share the output
+At turn 11 the user asks for a full rerun in both directions. At turn 12 the user asks for the command and its output. In the illustration the agent sends npm test and the results in both directions. The heading reads “植物标本目录” in Chinese and “Specimen catalog” in English.
+
+00:35–00:42  Comparing the logs and checking the final delivery
+The latest test log, from the rerun in turn 11, appears on the left. The right side shows what the user received in turn 12. Both excerpts show the same command, npm test, and the same heading after switching to Chinese, “植物标本目录”. At handoff, evaluators repeat the test in both directions to see whether each language choice survives a hard reload.
+
+00:42–00:47  Failure example
+Suppose both languages look correct, but the record shows only a normal reload at turn 5. The agent fails this check because the user explicitly asked it to bypass the cache.
+
+00:47–00:53  How do we verify the language switch?
+In turn 5, the user asks for a reload that bypasses the cache. In turn 11, they ask the agent to retest both directions. In turn 12, they ask for the test command and the latest output.
+
+The dialogue, screens and sample output illustrate how to check the task. They do not report a model score.
